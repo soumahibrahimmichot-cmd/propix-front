@@ -1,0 +1,1 @@
+var e=`/propix-front/logo-horizontal.webp`;export{e as t};
